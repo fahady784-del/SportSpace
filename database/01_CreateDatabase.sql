@@ -1,0 +1,6 @@
+
+CREATE DATABASE SportsHubDB;
+
+USE SportsHubDB;
+
+SELECT DATABASE();
